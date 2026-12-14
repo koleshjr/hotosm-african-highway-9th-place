@@ -132,3 +132,9 @@ bash training/run_training.sh /path/to/zindi
 - **External Auxiliary Datasets (strictly zero geographic overlap with competition regions)**:
   - **SpaceNet 3 & 5 (Roads)** (AWS Open Data, CC BY-SA 4.0 — Vegas, Paris, Shanghai, Khartoum, Moscow, Mumbai)
   - **DeepGlobe Road Extraction** (`k4nnguyen/deepglobe-roads` — Thailand, India, Indonesia)
+
+---
+
+## 🙌 Acknowledgments
+
+- **AI Assistance**: **Gemini 4 Neon** assisted throughout the entire experimentation phase — including pipeline architecture design, spatial cross-validation, loss & `CoANet-32ch` connectivity engineering, multi-backbone training orchestration, error forensics, and packaging.

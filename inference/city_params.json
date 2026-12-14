@@ -1,0 +1,26 @@
+{
+  "freetown": {
+    "t_hi": 0.60,
+    "t_lo": 0.28,
+    "min_comp_m": 10.0,
+    "min_spur_m": 3.0,
+    "shift_dx_px": 0.0,
+    "shift_dy_px": 0.0
+  },
+  "dandora": {
+    "t_hi": 0.42,
+    "t_lo": 0.20,
+    "min_comp_m": 10.0,
+    "min_spur_m": 3.0,
+    "shift_dx_px": 0.8,
+    "shift_dy_px": -0.5
+  },
+  "khayamandi": {
+    "t_hi": 0.54,
+    "t_lo": 0.24,
+    "min_comp_m": 10.0,
+    "min_spur_m": 3.0,
+    "shift_dx_px": 0.5,
+    "shift_dy_px": 3.5
+  }
+}

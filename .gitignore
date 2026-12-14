@@ -1,0 +1,24 @@
+# Python / C build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# OS files
+.DS_Store
+._*
+
+# Large local trained weights, probability maps, competition data, and outputs
+# (Kept locally for the Google Drive zip; excluded from GitHub!)
+inference/weights/*.pt
+inference/weights/*.pth
+inference/weights/*.ckpt
+inference/ensemble_maps/
+data/
+zindi/
+runs/
+outputs/*.csv
+*.tar
+*.zip
